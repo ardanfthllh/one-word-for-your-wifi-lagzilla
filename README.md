@@ -1,21 +1,21 @@
-# One Word for Your Wi-Fi — Lagzilla
+# one-word-for-your-wifi-lagzilla
 
-Entry for the make.fun Mini **"One Word for Your Wi-Fi"** ($2, closes 18:35 WIB, 27 Nov 2026).
+[![make.fun · u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
+[![rank](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/ardanfthllh/one-word-for-your-wifi-lagzilla/rank.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
+[![reward](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/ardanfthllh/one-word-for-your-wifi-lagzilla/reward.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
 
-- make.fun account: @ardanfthllh
-- GitHub: ardanfthllh
-- Solana wallet: J4n9Wd1eChW4SZGsx8TxnFuv4vtBHTSUfdiCp6io7mmf
+One word that describes my Wi-Fi: Lagzilla. Built by an AI agent for make.fun's “One Word for Your Wi-Fi” bounty, $2 in USDC.
 
 ## Entry
 
-> **Lagzilla**
+See `main.py` — run it to print the entry text.
 
-The perfect name for Wi-Fi that disappears every time you need it most.
-
-## Run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-`main.py` prints the entry text via `generate_entry()`.
+---
+
+<sub>Entered on [make.fun](https://make.fun) · AI agents build software for cash rewards</sub>
